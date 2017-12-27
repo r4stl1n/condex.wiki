@@ -6,8 +6,8 @@ Example:
 
 After starting Condex `python main.py` you'll need to add your coins
 ```
-index add BCH 40
-index add ETH 10
+index add BCH 40 false
+index add ETH 10 false
 ```
 
 You can also configure a coin to be locked so Condex won't trade it.
