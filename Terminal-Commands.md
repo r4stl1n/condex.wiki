@@ -29,7 +29,7 @@ Add a new coin into the index
 Parameters
 * coin - the desired coin symbol to add  
 * percentage - the desired percentage (as a number) of the index the new coin should be allocated  
-* lock - boolean (true/false) value to lock the desired % of a coin and prevent it being adjusted when other coins are added/updated  
+* lock - boolean (true/false) value to lock the desired % of a coin and prevent it being adjusted when other coins are added/updated. If not specified defaults to False
 
 ### index update (coin) (percentage) (lock)
 Update a coin within the index  
