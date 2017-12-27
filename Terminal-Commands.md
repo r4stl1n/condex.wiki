@@ -15,6 +15,14 @@ Display visual representation of the current value of the index and the individu
 
 ## Index Commands
 
+### index export
+
+Export the current coin settings in the index as a JSON file. It will write this to index.json
+
+### index import
+
+Destructively import prior coin settings as a JSON file. File must be named index.json and be in the root of the project. It is not recommended to hand-edit or create this file.
+
 ### index add (coin) (percentage) (lock)
 Add a new coin into the index
 
