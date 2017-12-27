@@ -7,6 +7,7 @@
 
 ### [Database Configuration](https://github.com/R4stl1n/condex/wiki/Database-Configuration)
 
+## [Create Your Index](https://github.com/R4stl1n/condex/wiki/Create-Your-Index)
+
 ## [Terminal Commands](https://github.com/R4stl1n/condex/wiki/Terminal-Commands)
 
-## [Create Your Index](https://github.com/R4stl1n/condex/wiki/Create-Your-Index)
