@@ -42,11 +42,17 @@ Parameters
 ### index lock (coin)
 Lock a coin to prevent it being adjusted
 
+Parameters
+* coin - the desired coin symbol to update
+
 ### index unlock (coin)
 Unlock a coin to allow it to be adjusted
 
+Parameters
+* coin - the desired coin symbol to update
+
 ### index remove (coin)
-Remove a coin from the index
+Remove a coin from the index. You **cannot** remove BTC from the index
 
 Parameters
 * coin - the desired coin symbol to update
