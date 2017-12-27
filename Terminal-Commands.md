@@ -39,6 +39,12 @@ Parameters
 * percentage - the new desired percentage of the index the coin should be allocated  
 * lock - boolean (true/false) value to lock the desired % of a coin and prevent it being adjusted when other coins are added/updated  
 
+### index lock (coin)
+Lock a coin to prevent it being adjusted
+
+### index unlock (coin)
+Unlock a coin to allow it to be adjusted
+
 ### index remove (coin)
 Remove a coin from the index
 
