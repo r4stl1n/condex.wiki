@@ -6,6 +6,9 @@ Requirements:
 * Python installed - this app should work with both Python 2.7 and Python 3
 * pip installed
 
+Optional for testing, recommended for production:
+* one of mySQL or postgresql [info](https://github.com/R4stl1n/condex/wiki/Database-Configuration)
+
 ##### Configure your Bittrex API key
 1. Create a copy of the configuration template
 ```
