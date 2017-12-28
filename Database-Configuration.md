@@ -46,10 +46,10 @@ Instructions:
 3. Uncomment and fill out the following block by remove the # infront of the lines and replacing the username, password, host, and database name.
 
 > internal_database = PooledPostgresqlDatabase(
-    'database_name',  # Required by Peewee.
-    user='database_user',  # Will be passed directly to psycopg2.
-    password='database_password',  # Ditto.
-    host='database_host',  # Ditto.
+    'database_name',
+    user='database_user',
+    password='database_password',
+    host='database_host',
     max_connections=32,
    stale_timeout=300,
 )
