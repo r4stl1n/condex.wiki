@@ -8,6 +8,11 @@ For these instructions we are going to assume you have already install the requi
 
 ### Mysql Setup
 
+Note: It is expected that you use the mysqlclient pip library rather than the pymysql due to native execution speed. To install it please run
+> pip install mysqlclient
+
+Instructions:
+
 1. Create a database called 'condex'
 
 > sql> create database condex;
