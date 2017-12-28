@@ -19,7 +19,7 @@ Instructions:
 
 2. Open the database.py file located in the Config/ directory and comment out the following line by putting a # infront of it.
 
-> #internal_database = SqliteDatabase(CondexConfig.DATABASE)
+> #internal_database = PooledSqliteDatabase(CondexConfig.DATABASE)
 
 3. Uncomment and fill out the following block by remove the # infront of the lines and replacing the username, password, host, and database name.
 
@@ -41,7 +41,7 @@ Instructions:
 
 2. Open the database.py file located in the Config/ directory and comment out the following line by putting a # infront of it.
 
-> #internal_database = SqliteDatabase(CondexConfig.DATABASE)
+> #internal_database = PooledSqliteDatabase(CondexConfig.DATABASE)
 
 3. Uncomment and fill out the following block by remove the # infront of the lines and replacing the username, password, host, and database name.
 
