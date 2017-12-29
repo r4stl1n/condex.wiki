@@ -11,6 +11,9 @@ For these instructions we are going to assume you have already install the requi
 Note: It is expected that you use the mysqlclient pip library rather than the pymysql due to native execution speed. To install it please run
 > pip install mysqlclient
 
+Note: If this command fails with 'mysql_config not found' you may need to install the mysql dev client:
+> apt-get install libmysqlclient-dev
+
 Instructions:
 
 1. Create a database called 'condex'
