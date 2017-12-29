@@ -2,6 +2,13 @@ Start the application
 ```
 $ python main.py
 ```
+
+If you have not run the celery tasks and you want to check out these commands you may need to issue the following statements first or you'll likely run into application issues
+
+```
+$ debug coin_update
+$ debug wallet_update
+```
 ## Show Commands
 
 ### show coins
