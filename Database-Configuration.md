@@ -29,6 +29,8 @@ Instructions:
 * MYSQL_USER_PASSWORD
 * MYSQL_HOST
 
+4. Change the USE_DATABASE field in the config file to MYSQL
+
 ### Postgres Setup
 
 1. Create a database called 'condex'
@@ -40,3 +42,5 @@ Instructions:
 * POSTGRES_DB_USER
 * POSTGRES_USER_PASSWORD
 * POSTGRES_HOST
+
+4. Change the USE_DATABASE field in the config file to POSTGRES
