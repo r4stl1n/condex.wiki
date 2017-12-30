@@ -30,6 +30,12 @@ Export the current coin settings in the index as a JSON file. It will write this
 
 Destructively import prior coin settings as a JSON file. File must be named index.json and be in the root of the project. It is not recommended to hand-edit or create this file.
 
+### index marketcap (num_coins)
+Generate an index.json file based on current market cap. This will include the top number of coins specified (if supported by Bittrex) and they will be automatically weighted based on market cap. After running this command you can import the new index by running `index import`
+
+Parameters
+* num_coins - the number of coins you'd like to include in your index
+
 ### index add (coin) (percentage) (lock)
 Add a new coin into the index
 
