@@ -20,17 +20,20 @@ Instructions:
 
 > sql> create database condex;
 
-2. Open the database.py file located in the Config/ directory and comment out the following line by putting a # infront of it.
+2. Assign a user called 'condex'@'localhost' permissions to the database
+> sql> grant all on condex.* to 'condex'@'localhost' identified by 'your_password_here'
+
+3. Open the database.py file located in the Config/ directory and comment out the following line by putting a # infront of it.
 
 > #internal_database = PooledSqliteDatabase(CondexConfig.DATABASE)
 
-3. Uncomment and fill out the following block by remove the # infront of the lines and replacing the username, password, host, and database name.
+4. Uncomment and fill out the following block by remove the # infront of the lines and replacing the username, password, host, and database name.
 
 > internal_database = PooledMySQLDatabase(
-    'database_name',
-    user='database_user',
-    passwd='database_password',
-    host='database_host',
+    'condex',
+    user='condex',
+    passwd='your_password_here',
+    host='localhost',
     max_connections=32,
     stale_timeout=300,
 )
