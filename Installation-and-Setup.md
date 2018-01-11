@@ -35,14 +35,33 @@ $ pip install  -r requirements.txt
 $ python main.py
 ```
 
+In one terminal run the following:
+
+```text
+$ cd condex
+
+$ screen
+
+$ source .env/bin/activate
+
+$ celery -A Tasks worker -B --loglevel=INFO --concurrency=1 -Q Condex-Update-Queue -n Condex-Update-Worker
+
+$ exit
+
+```
+
 In another terminal run the following:
 ```text
 $ cd condex
 
+$ screen
+
 $ source .env/bin/activate
 
-$ celery -A Tasks worker -B --loglevel=DEBUG --concurrency=4
-```
+$ celery -A Tasks worker --loglevel=INFO --concurrency=8 -Q Condex-Trade-Queue -n Condex-Trade-Worker
 
+$ exit
+
+```
 ##### Notes
 Only the celery task is required for your index to continue to be managed. The condex main frontend main.py is only required for modifying and maintaining the index fund.
