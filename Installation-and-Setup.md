@@ -46,7 +46,7 @@ $ source .env/bin/activate
 
 $ celery -A Tasks worker -B --loglevel=INFO --concurrency=1 -Q Condex-Update-Queue -n Condex-Update-Worker
 
-$ exit
+<Hit Key Combination> Ctrl+A+D
 
 ```
 
@@ -60,7 +60,7 @@ $ source .env/bin/activate
 
 $ celery -A Tasks worker --loglevel=INFO --concurrency=8 -Q Condex-Trade-Queue -n Condex-Trade-Worker
 
-$ exit
+<Hit Key Combination> Ctrl+A+D
 
 ```
 ##### Notes
