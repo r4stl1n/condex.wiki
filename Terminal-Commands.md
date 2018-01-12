@@ -42,7 +42,7 @@ Add a new coin into the index
 Parameters
 * coin - the desired coin symbol to add  
 * percentage - the desired percentage (as a number) of the index the new coin should be allocated  
-* lock - boolean (true/false) value to lock the desired % of a coin and prevent it being adjusted when other coins are added/updated. If not specified defaults to False
+* lock (Optional) - boolean (true/false) value to lock the desired % of a coin and prevent it being adjusted when other coins are added/updated. If not specified defaults to False
 
 ### index update (coin) (percentage) (lock)
 Update a coin within the index  
@@ -85,6 +85,13 @@ Parameters
 ### index start now
 
 Start the index process and buy all the required amounts of coins to match the desired percentages
+
+### index equalweight
+Equally distribute the unlocked allocation across the unlocked coins.  (ie. If existing coins are BTC, ETH, LTC, BCH will set each to 25%)
+
+### index bulkadd (coins)
+Parameters
+* coins - enter the coins to add the index separated by comma.  (ie. index bulkadd ETH,LTC,XRP)
 
 ## Debug Commands
 The below functions are run automatically within the Celery task processes and are not required during normal usage of the index.
