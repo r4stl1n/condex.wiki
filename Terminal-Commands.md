@@ -90,6 +90,7 @@ Start the index process and buy all the required amounts of coins to match the d
 Equally distribute the unlocked allocation across the unlocked coins.  (ie. If existing coins are BTC, ETH, LTC, BCH will set each to 25%)
 
 ### index bulkadd (coins)
+Add multiple coins to the index, will set minimum necessary allocation to each.  Afterwards can update each or use index equalweight to set the necessary allocation.
 Parameters
 * coins - enter the coins to add the index separated by comma.  (ie. index bulkadd ETH,LTC,XRP)
 
